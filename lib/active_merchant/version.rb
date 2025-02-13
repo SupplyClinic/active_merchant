@@ -1,3 +1,3 @@
 module ActiveMerchant
-  VERSION = '1.64.5'
+  VERSION = '1.64.6'
 end
